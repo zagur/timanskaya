@@ -66,14 +66,20 @@ p{color:var(--muted);margin:0 0 20px}
 .about-copy h2{margin-bottom:23px}
 .about-copy .text-link{margin-top:5px}
 .sauna-feature,.sauna-page{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
-.sauna-feature-art{aspect-ratio:1.28;position:relative;display:grid;place-items:center;overflow:hidden;border:1px solid #dcd7c7;border-radius:3px;background:radial-gradient(circle at 75% 22%,#e0cba9 0 12%,transparent 38%),linear-gradient(135deg,#d9c6a9,#90765b 52%,#3c4b3b)}
+.sauna-feature-art{aspect-ratio:1.28;position:relative;display:grid;place-items:center;overflow:hidden;border:1px solid #dcd7c7;border-radius:3px;background:#d9c6a9}
+.sauna-feature-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sauna-feature-art::after{content:"";position:absolute;inset:0;background:#17271d47}
 .sauna-feature-art::before{content:"";position:absolute;inset:10%;border:1px solid #ffffff94}
-.sauna-feature-art span{position:relative;color:#fff;font-family:var(--serif);font-size:clamp(23px,3vw,39px);letter-spacing:2px;text-align:center;text-shadow:0 2px 14px #263b2e88}
+.sauna-feature-art span{position:relative;z-index:1;color:#fff;font-family:var(--serif);font-size:clamp(23px,3vw,39px);letter-spacing:2px;text-align:center;text-shadow:0 2px 14px #263b2e88}
 .sauna-feature-copy h2{margin-bottom:20px}
 .sauna-feature-copy p{max-width:530px}
 .sauna-actions{display:flex;align-items:center;flex-wrap:wrap;gap:22px}
 .sauna-page-art{aspect-ratio:1.1}
 .sauna-disclaimer{margin-top:20px;font-size:12px}
+.sauna-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.sauna-gallery figure{margin:0;background:var(--paper);border:1px solid var(--line)}
+.sauna-gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.sauna-gallery figcaption{padding:12px 16px;font-size:13px;font-weight:600;color:var(--green-dark)}
 .visit{display:flex;justify-content:space-between;align-items:center;gap:30px}
 .visit h2{margin:10px 0 8px}
 .visit p{margin:0;max-width:560px;font-size:14px}
@@ -126,3 +132,4 @@ p{color:var(--muted);margin:0 0 20px}
 @media(max-width:900px){.wrap{width:min(100% - 40px,1160px)}.nav{gap:18px}nav{gap:16px}.header-cta{display:none}.hero{gap:34px}.welcome-inner{grid-template-columns:1fr 1.4fr;gap:16px}.welcome-inner .plain{grid-column:2}.about,.sauna-feature,.sauna-page{gap:38px}.room-detail{gap:32px}.contacts-page{gap:34px}.footer{grid-template-columns:1fr 1.3fr}.footer-links{grid-column:1/-1}}
 @media(max-width:680px){.wrap{width:calc(100% - 36px)}.nav{min-height:72px;flex-wrap:wrap;gap:0}.brand{font-size:20px}.burger{display:flex;width:42px;height:40px;flex-direction:column;justify-content:center;gap:5px;align-items:center;border:1px solid var(--line);background:transparent;color:var(--green);border-radius:3px;cursor:pointer}.burger span{width:17px;height:1px;background:var(--green);transition:transform .2s}.burger[aria-expanded=true] span:first-child{transform:translateY(3px) rotate(45deg)}.burger[aria-expanded=true] span:last-child{transform:translateY(-3px) rotate(-45deg)}nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:7px 0 15px}nav.open{display:flex}nav a{padding:11px 1px;border-top:1px solid var(--line)}nav a::after{display:none}.hero{grid-template-columns:1fr;gap:28px;padding-top:42px;padding-bottom:48px}.hero h1{font-size:clamp(45px,12vw,62px)}.hero-photo{aspect-ratio:1.08}.hero-meta{margin-top:28px}.welcome-inner{display:flex;flex-direction:column;align-items:flex-start;gap:9px;padding:22px 0}.welcome-inner p{font-size:21px}.welcome-inner .plain{margin-top:4px}.section{padding-top:55px;padding-bottom:55px}.section-heading{display:block;margin-bottom:24px}.section-heading p{margin-top:13px}.cards,.about,.sauna-feature,.sauna-page,.room-detail,.contacts-page{grid-template-columns:1fr;gap:22px}.card-copy{padding:21px}.card-copy p{min-height:0}.section-end{align-items:flex-start;flex-direction:column}.about{gap:28px}.about-photo{aspect-ratio:1.15}.sauna-feature-art{aspect-ratio:1.15}.sauna-actions{align-items:flex-start;flex-direction:column}.visit{align-items:flex-start;flex-direction:column}.page-hero{padding:47px 0 42px}.page-hero h1{font-size:43px}.room-detail{padding-bottom:26px}.room-detail.reverse .room-photo{order:0}.room-detail .room-photo{aspect-ratio:1.12}.feature-grid{grid-template-columns:1fr;gap:12px}.feature{padding:19px}.map-art{height:250px}.map-caption{align-items:flex-start;flex-direction:column}.contact-note-wrap{align-items:flex-start;flex-direction:column}.contact-note-wrap h2{font-size:31px}.footer{grid-template-columns:1fr;gap:18px;padding:26px 0}.footer-links{grid-column:auto;flex-wrap:wrap;gap:16px}.footer p{line-height:1.8}.hero-actions>.button{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+@media(max-width:680px){.sauna-gallery{grid-template-columns:1fr;gap:14px}.sauna-gallery img{aspect-ratio:16/10}}
